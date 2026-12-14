@@ -1,0 +1,15 @@
+{
+  "name": "actual-armor",
+  "owner": {
+    "name": "Actual Armor"
+  },
+  "description": "Actual Armor plugins for AI agents.",
+  "plugins": [
+    {
+      "name": "actual-armor",
+      "source": "./plugins/claude/actual-armor",
+      "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date.",
+      "version": "0.1.0"
+    }
+  ]
+}

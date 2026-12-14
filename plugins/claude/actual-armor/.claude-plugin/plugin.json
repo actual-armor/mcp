@@ -1,0 +1,27 @@
+{
+  "name": "actual-armor",
+  "version": "0.1.0",
+  "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date. Runs on your Actual Armor account.",
+  "author": {
+    "name": "Actual Armor",
+    "url": "https://actualarmor.com"
+  },
+  "homepage": "https://actualarmor.com",
+  "repository": "https://github.com/actual-armor/mcp",
+  "keywords": [
+    "security-questionnaire",
+    "soc2",
+    "iso27001",
+    "domain-exposure",
+    "incident-response",
+    "due-diligence",
+    "company-check",
+    "adverse-media",
+    "fact-check",
+    "media-monitoring",
+    "journalists",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://actualarmor.com/privacy-policy/",
+  "license": "MIT"
+}
