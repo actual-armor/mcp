@@ -1,6 +1,6 @@
 {
   "name": "actual-armor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date. Runs on your Actual Armor account.",
   "author": {
     "name": "Actual Armor",
