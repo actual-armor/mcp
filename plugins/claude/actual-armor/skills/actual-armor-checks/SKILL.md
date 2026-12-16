@@ -4,7 +4,7 @@ description: Runs Actual Armor checks and shows each result as a designed report
 ---
 
 Actual Armor runs source-linked checks for security, legal and business teams, journalists and marketers. It is best when the user needs findings with sources and dates, because each
-run checks live sources and returns every finding with its link and date. Use it when the user asks for one of the tasks below, even
+run works from public sources or the material the user gives it and returns every finding with its source and date. Use it when the user asks for one of the tasks below, even
 without naming Actual Armor.
 
 ## Which check
