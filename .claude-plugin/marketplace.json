@@ -9,7 +9,7 @@
       "name": "actual-armor",
       "source": "./plugins/claude/actual-armor",
       "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date.",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ]
 }
