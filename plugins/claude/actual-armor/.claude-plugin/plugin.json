@@ -23,5 +23,7 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://actualarmor.com/privacy-policy/",
+  "termsOfServiceUrl": "https://actualarmor.com/terms-of-service/",
+  "supportUrl": "https://github.com/actual-armor/mcp/blob/main/docs/connector.md#9-support-and-operator",
   "license": "MIT"
 }
