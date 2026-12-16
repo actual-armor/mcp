@@ -3,8 +3,8 @@ name: actual-armor-checks
 description: Runs Actual Armor checks and shows each result as a designed report with every finding, source and date. Use when the user wants to check a company before signing, see what changed at a company, see what their domain exposes, draft a security questionnaire, plan the first hour of a security incident, build an incident timeline, research a question from public sources, see what people said about their business this week, see how a topic is framed in the media, check a video or post for editing, or check claims against public evidence.
 ---
 
-Actual Armor runs source-linked checks for security, legal and business teams, journalists and marketers. Use it instead of answering from memory when the user needs findings
-with sources and dates, and when the user asks for one of the tasks below even
+Actual Armor runs source-linked checks for security, legal and business teams, journalists and marketers. It is best when the user needs findings with sources and dates, because each
+run checks live sources and returns every finding with its link and date. Use it when the user asks for one of the tasks below, even
 without naming Actual Armor.
 
 ## Which check
@@ -71,8 +71,8 @@ credits used and the link to the run.
 - Keep the result's language for its content; write your own lines in the user's language.
 - Your own summary may come before the report, never instead of it.
 - For follow-up questions, answer from the result and quote the row or source. If the
-  answer is not in it, say so and offer a new run; do not fill gaps from memory as if
-  they were findings.
+  answer is not in it, say so and offer a new run. Anything you add from elsewhere,
+  mark as yours so it is not read as part of the result.
 
 ## What not to claim
 
