@@ -1,6 +1,7 @@
 # Actual Armor for AI agents
 
-Run Actual Armor checks from inside Claude and other AI agents. You ask in plain
+Cybersecurity and OSINT checks from inside Claude and other AI agents, for people without
+a security team, IT providers, analysts and journalists. You ask in plain
 words; the agent finds the right check, runs it on your Actual Armor account and
 returns the result with its sources and dates.
 
@@ -10,20 +11,28 @@ Armor and shows you what comes back. The agents run on Actual Armor's infrastruc
 operated by Tuluko Group OÜ, and use large language models from OpenAI, Google,
 Anthropic and xAI, chosen per check.
 
-## Security
+## Domain, mail and vulnerabilities
 
 | Check | What you get |
 |---|---|
-| **Check what your domain exposes** | What your company's domain shows to outsiders and what to fix first, from public records only. For a domain you own or are authorised to review. |
-| **Draft answers to a security questionnaire** | A first-draft answer to every question in a customer's security questionnaire, with honest gaps and what closes each. |
-| **Get a first-hour plan for a security incident** | An ordered first-hour plan from your country's official guidance. |
+| **Check what your domain exposes** | What a stranger can do with your domain today, and the exact records that close the gaps. Public records only, for a domain you own or look after. |
+| **Find names that imitate your domain** | 36 similar names checked: who holds them since when, which can send mail and what to do today. |
+| **Find out why your mail lands in spam** | The cause in one sentence, the proof from your domain records and the records to change. |
+| **Check which vulnerabilities to fix first** | A fix order for your software or CVE list: what attackers already use, whether it fits your version and which update closes it. |
+
+## Incidents and questionnaires
+
+| Check | What you get |
+|---|---|
+| **Get a first-hour plan for a security incident** | Steps for right now in order, a message ready to send and the deadlines in your country. |
 | **Build an incident timeline from your notes** | One dated timeline, with a source, status and confidence for every event and the conflicts and gaps shown. |
+| **Draft answers to a security questionnaire** | An answer to every question, ready to paste, with honest gaps and what to fix before the deadline. |
 
 ## Companies
 
 | Check | What you get |
 |---|---|
-| **Check a company before you sign** | A short linked note on what the company's register, courts, news and reviews show, which signals to follow up and what to ask before you sign. |
+| **Check a company before you sign** | What in the public record should change your decision, price or terms, with dated facts and points for the contract. |
 | **See what changed at a company** | A dated list of what changed in the last year: management, ownership, legal status, filings, lawsuits, with links and what to re-check. |
 | **See what people said about your business this week** | This week's reviews, posts, news and forum threads grouped into themes with quotes, plus the items that need your reply. |
 
@@ -65,9 +74,9 @@ one. A new account starts with a welcome credit for your first checks.
 
 ## Try it
 
-- "Draft answers to this security questionnaire from a customer: [paste]. We are a 20-person SaaS company on AWS."
+- "Can someone send mail in the name of our domain example.com? Show me the record that stops it."
+- "Someone in accounting entered the password on a fake Microsoft page an hour ago. We are in Germany. What do we do now?"
 - "Check Northvolt AB in Sweden before we sign a supply contract."
-- "How is the EU AI Act being framed in the media this week?"
 
 ## Documentation
 

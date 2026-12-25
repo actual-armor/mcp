@@ -1,7 +1,7 @@
 {
   "name": "actual-armor",
-  "version": "0.2.1",
-  "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date. Runs on your Actual Armor account.",
+  "version": "0.3.0",
+  "description": "Cybersecurity and OSINT checks for people without a security team: domain and mail, vulnerabilities, incidents, companies, claims and media. Each finding with its source and date. Runs on your Actual Armor account.",
   "author": {
     "name": "Actual Armor",
     "url": "https://actualarmor.com"
@@ -9,17 +9,20 @@
   "homepage": "https://actualarmor.com",
   "repository": "https://github.com/actual-armor/mcp",
   "keywords": [
+    "cybersecurity",
+    "osint",
+    "domain-security",
+    "dmarc",
+    "spf",
+    "phishing",
+    "vulnerability",
+    "cve",
+    "incident-response",
     "security-questionnaire",
     "soc2",
-    "iso27001",
-    "domain-exposure",
-    "incident-response",
     "due-diligence",
-    "company-check",
-    "adverse-media",
     "fact-check",
-    "media-monitoring",
-    "journalists",
+    "open-source-intelligence",
     "mcp"
   ],
   "privacyPolicyUrl": "https://actualarmor.com/privacy-policy/",

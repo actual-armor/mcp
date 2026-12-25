@@ -13,13 +13,20 @@ Anthropic and xAI, chosen per check.
 
 ## 1. What the connector does
 
-Eleven checks are available through the connector.
+Fourteen checks are available through the connector.
 
 **Security**
 
 - **Check what your domain exposes.** What your company's domain shows to outsiders
   and what to fix first, from public records only. Give a domain you own or are
   authorised to review.
+- **Find names that imitate your domain.** Which of 36 similar names others hold, which
+  can send mail and what to do today. Give a domain you own or look after.
+- **Find out why your mail lands in spam.** The cause and the exact records to change.
+  Give the domain you send from and, if you have it, the bounce message.
+- **Check which vulnerabilities to fix first.** A fix order: what is already exploited,
+  whether it fits your version and which update closes it. Give your software with
+  versions or a list of CVE numbers.
 - **Draft answers to a security questionnaire.** A first-draft answer to every
   question in a customer's security questionnaire, with honest gaps and what closes
   each. Paste the questionnaire and a few facts about how your company works.
