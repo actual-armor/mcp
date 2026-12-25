@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "actual-armor",
   "displayName": "Actual Armor",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Cybersecurity and OSINT checks for people without a security team: domain, mail, incidents, companies and claims, each finding with its source.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
