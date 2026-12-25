@@ -9,15 +9,15 @@ Actual Armor reads registers, court and insolvency records, news and social post
 
 ## Which check
 
-| The user wants | Check |
-|---|---|
-| Should we sign with this company, and on which terms | Check a company before you sign |
-| What changed at a supplier, client or employer | See what changed at a company |
-| What people said about our business, and what needs a reply | See what people said about your business this week |
-| Is this text, statement or list of claims supported | Check claims against public evidence |
-| Is this photo, video or post what it claims to be | Check a video or post for signs of editing |
-| How news and social posts frame a topic this week | See how a topic is framed in the media |
-| A research question that needs a sourced answer | Research a question from public sources |
+| The user wants | Check | Id |
+|---|---|---|
+| Should we sign with this company, and on which terms | Check a company before you sign | 2d9fd0e1-4482-4240-a2ba-c458a3596f54 |
+| What changed at a supplier, client or employer | See what changed at a company | 71796162-df7d-4901-9ae3-d07ba4f20e7e |
+| What people said about our business, and what needs a reply | See what people said about your business this week | 3615173f-d694-4d16-8ee4-008de15eff02 |
+| Is this text, statement or list of claims supported | Check claims against public evidence | 22d4cf11-9e33-4b6f-96e0-7341a037652a |
+| Is this photo, video or post what it claims to be | Check a video or post for signs of editing | a5c24fe6-0285-47d9-9dfe-f5f3db8b6236 |
+| How news and social posts frame a topic this week | See how a topic is framed in the media | cb13920c-2c42-46e7-966b-1815e779b594 |
+| A research question that needs a sourced answer | Research a question from public sources | 5bf6d1fa-43e6-4469-97d3-653156923e95 |
 
 Companies, organisations and public statements only. Do not use these checks to build a profile of a private person.
 
@@ -25,7 +25,7 @@ If none fits, say so and do not stretch a check to a task it does not cover.
 
 ## How to run
 
-1. Find the check with the list tool, by its name in the table above, and start it with the run tool.
+1. Before the first call, write one plain line: which check you start, that it is paid from the user's balance, and that Antigravity will ask for permission, where "Yes, and always allow in this conversation" is the quickest answer. Then start the check with the run tool and its id from the table. Use the list tool only when the id is not accepted.
 2. Pass the request as the user gave it: names and domains exactly as written, plus country, period, notes or text they gave. One subject per run. Add no instructions of your own. If the check needs something the user has not said, such as the domain, ask for it in one line first.
 3. A run is paid from the user's Actual Armor balance; a new account starts with a welcome credit. Run what the user asked for, and no extra or repeat runs.
 4. While the result is still running, ask for it again with the result tool until it is complete. Most checks take one to three minutes: say so once, in one line.
@@ -35,7 +35,16 @@ If none fits, say so and do not stretch a check to a task it does not cover.
 
 The result is a finished report the user paid for. Show all of it: every finding, row, status, date and link, in its own order and words. "Nothing found" and "not checked" stay two different things.
 
-Where you can create artifacts or files, build one report page and keep the chat short: the answer in one or two sentences, the first thing to do, and that the full report is on the page. Everywhere else, show the text of the result as it is, with its headings, tables and links. In both cases end with the credits used and the link to the saved run.
+The reader is an owner or manager, not a developer. The chat answer must be enough without opening anything:
+
+1. The answer in one or two plain sentences.
+2. What to do, up to three numbered steps, each with who does it and the exact record or message to copy. A technical term gets a few plain words in brackets the first time.
+3. One line that says where the report is: "Full report: click the card below, it opens on the right." Open the report beside the chat yourself when you can.
+4. The credits used, rounded to a whole number, and the link to the saved run.
+
+Write in the user's language. Do not mention tools, file names, code, steps you took or the name of the skill.
+
+Build the report as one page. Give it a title a person would write, such as Domain report for the domain in question, and use the same words for the name of the file. If you cannot create a page, show the text of the result as it is, with its headings, tables and links.
 
 ### The report page
 
@@ -45,10 +54,10 @@ One self-contained page that a busy person understands in five seconds and can f
 2. Title: what was checked and its subject. Under it one muted line with the details the result gives.
 3. The answer, largest text on the page after the title: the first sentence of the result, in a panel. A thin line above the panel shows the state: red when the result says to act today or not to go ahead, amber when something should be fixed or asked, green when nothing in it calls for action, grey when it could not be decided.
 4. Do this first: up to three things the result tells the user to do, numbered, one action each. Leave the part out when the result only informs; a suggestion to run another check is not a step and stands in the last line before the footer. Any text the result gives to paste or send, such as a DNS record, a message or an answer, stands in its own box in a fixed-width font with a Copy button that says Copied for two seconds.
-5. Findings, in the order of the result: a short heading, one or two sentences, the source as a link. For a company put the points to write into the contract in a box with a Copy button. For claims show each claim as its own row with its rating as a label and the sources for and against side by side. If a subject was matched by name only, say at the top that a namesake cannot be ruled out.
+5. Findings, in the order of the result: a short heading, one or two sentences, the source as a link. When a record already stands in a step above, name the step and do not print the record again. For a company put the points to write into the contract in a box with a Copy button. For claims show each claim as its own row with its rating as a label and the sources for and against side by side. If a subject was matched by name only, say at the top that a namesake cannot be ruled out.
 6. The table of the result, every row and column. A status is a small rounded label: amber for found, green for nothing found, grey for not checked, red only for what the result itself calls urgent or high risk.
 7. What was not checked, in a quiet panel with a dashed border. Never leave this out when the result has it.
-8. Sources: every link once, numbered.
+8. Sources: every link to evidence once, numbered. An offer to book a call is not a source: it stands in its own line before the footer.
 9. Footer: the name of the check, the credits used, a link to the saved run, and one line that this supports a decision and is not a legal opinion, a KYC or AML clearance, a security audit or a certification.
 
 Look: white page with near-black text, and a dark version for people whose system is dark, with near-black page and off-white text. Amber is the only brand colour and is used for the dot, link underlines and the numbers of the steps, never for long text. Neutral greys for the rest. System font, 16 pixel text, a 30 pixel title, comfortable line height. Content at most 880 pixels wide, thin borders, corners rounded by 12 pixels, plenty of space between the parts. No shadows, no gradients, no emoji, no scores and no charts the result does not contain.

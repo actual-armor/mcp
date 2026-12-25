@@ -1,23 +1,35 @@
-# Actual Armor plugin for Antigravity
+# Actual Armor
 
-Cybersecurity and OSINT checks for people without a security team, IT providers, analysts
-and journalists. Every finding comes with its source and date.
+Cybersecurity and OSINT checks for people without a security team. Ask in plain words, get the
+answer, what to do first and a report you can forward. Every finding has its source and date.
 
-- **MCP server**: connects Antigravity to Actual Armor (`https://chat.actualarmor.com/v1/mcp`).
-- **Three skills**: domain, mail and vulnerabilities; incidents and security questionnaires;
-  companies, claims and open sources.
+## How to start
 
-**Who writes the answer.** The result of a check is written by Actual Armor's own AI agents,
-not by the assistant you ask. Your assistant passes your request to Actual Armor and shows
-you what comes back. The agents run on Actual Armor's infrastructure, operated by Tuluko
-Group OÜ, and use large language models from OpenAI, Google, Anthropic and xAI, chosen per
-check.
+1. Open **Accounts** on this page, click **Sign in** and create an Actual Armor account. A new
+   account starts with a welcome credit.
+2. Start a new conversation and ask, for example: *Can someone send mail in the name of our
+   domain?*
+3. Antigravity asks for permission. Choose **Yes, and always allow in this conversation**.
 
-**What you need.** An Actual Armor account; a new one starts with a welcome credit. Each
-check is paid from your prepaid balance. After installing, authenticate the Actual Armor
-server and sign in in your browser.
+The answer comes in one to three minutes. The full report opens from the card under it.
 
-The checks read public records and what you give them. They do not scan or log in anywhere.
-They are not legal advice, a security audit or a certification.
+## What you can check
+
+- **Domain and mail:** who can send mail as you, why invoices land in spam, who registered a name
+  like yours, what software to patch first.
+- **Incidents:** what to do in the first hour, one timeline from your notes, answers to a client's
+  security questionnaire.
+- **Companies and open sources:** a company before you sign, what changed there, what people say
+  about your business, claims, photos, videos and posts.
+
+## Good to know
+
+Each check is paid from your prepaid balance. The checks read public records and what you give
+them. They do not scan or log in anywhere. They are not legal advice, a security audit or a
+certification.
+
+**Who writes the answer.** Actual Armor's own AI agents, not the assistant you ask. They run on
+Actual Armor's infrastructure, operated by Tuluko Group OÜ, and use large language models from
+OpenAI, Google, Anthropic and xAI, chosen per check.
 
 Support: support@actualarmor.com. Privacy: https://actualarmor.com/privacy-policy/

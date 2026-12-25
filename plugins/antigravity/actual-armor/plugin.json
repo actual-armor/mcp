@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "actual-armor",
   "displayName": "Actual Armor",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Cybersecurity and OSINT checks for people without a security team: domain, mail, incidents, companies and claims, each finding with its source.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Can someone send mail in the name of our domain example.com? Show me the record that stops it",
-    "Someone in accounting entered the password on a fake Microsoft page an hour ago. We are in Germany. What do we do now?",
-    "Check these claims against public evidence before we put them in a presentation"
+    "Can someone send mail in the name of our company? Ask me for the domain",
+    "Someone entered their password on a fake Microsoft page. What do we do now?",
+    "Check a claim before we publish it. Ask me for the text"
   ],
   "author": {
     "name": "Actual Armor",
@@ -17,5 +17,14 @@
   "homepage": "https://actualarmor.com",
   "repository": "https://github.com/actual-armor/mcp",
   "license": "MIT",
-  "keywords": ["cybersecurity", "osint", "dmarc", "phishing", "vulnerability", "incident-response", "due-diligence", "fact-check"]
+  "keywords": [
+    "cybersecurity",
+    "osint",
+    "dmarc",
+    "phishing",
+    "vulnerability",
+    "incident-response",
+    "due-diligence",
+    "fact-check"
+  ]
 }
