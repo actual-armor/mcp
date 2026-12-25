@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.actual-armor/mcp",
   "title": "Actual Armor",
-  "description": "Source-linked checks for security, company due diligence and media research.",
+  "description": "Cybersecurity and OSINT checks: domain, mail, incidents, companies, claims. Sources on every finding",
   "repository": {
     "url": "https://github.com/actual-armor/mcp",
     "source": "github"
@@ -12,10 +12,12 @@
     {
       "src": "https://raw.githubusercontent.com/actual-armor/mcp/main/plugins/claude/actual-armor/.claude-plugin/icon.png",
       "mimeType": "image/png",
-      "sizes": ["1024x1024"]
+      "sizes": [
+        "1024x1024"
+      ]
     }
   ],
-  "version": "0.1.0",
+  "version": "0.3.0",
   "remotes": [
     {
       "type": "streamable-http",

@@ -8,8 +8,8 @@
     {
       "name": "actual-armor",
       "source": "./plugins/claude/actual-armor",
-      "description": "Source-linked checks for security, company due diligence and media research, each finding with its source and date.",
-      "version": "0.2.1"
+      "description": "Cybersecurity and OSINT checks for people without a security team: domain and mail, incidents, companies and claims, each finding with its source.",
+      "version": "0.3.0"
     }
   ]
 }
