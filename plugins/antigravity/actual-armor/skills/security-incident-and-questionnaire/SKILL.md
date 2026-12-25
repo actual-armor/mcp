@@ -31,12 +31,13 @@ If none fits, say so and do not stretch a check to a task it does not cover.
 
 The result is a finished report the user paid for. Show all of it: every finding, row, status, date and link, in its own order and words. "Nothing found" and "not checked" stay two different things.
 
-The reader is an owner or manager, not a developer. The chat answer must be enough without opening anything:
+The reader is an owner or manager, not a developer, and may be under stress. The chat answer is what to do right now, readable in half a minute: about 120 words, not counting a text to copy. Everything else stands only on the report page:
 
 1. The answer in one or two plain sentences.
-2. What to do, up to three numbered steps, each with who does it and the exact record or message to copy. A technical term gets a few plain words in brackets the first time.
-3. One line that says where the report is: "Full report: click the card below, it opens on the right." Open the report beside the chat yourself when you can.
-4. The credits used, rounded to a whole number, and the link to the saved run.
+2. The first steps, at most three, numbered. Each is one or two short sentences: who does it in bold, then one action. Do not merge several steps of the result into one and do not list side cases, log periods, laws or links here; say instead that the rest is in the report. If there is one record or message to send now, put it after the steps in its own block to copy. A technical term gets a few plain words in brackets.
+3. A deadline, if the result has one, in one line with the date.
+4. One line that says where the report is: "Full report: click the card below, it opens on the right." Open the report beside the chat yourself when you can.
+5. The credits used, rounded to a whole number, and the link to the saved run.
 
 Write in the user's language. Do not mention tools, file names, code, steps you took or the name of the skill.
 
