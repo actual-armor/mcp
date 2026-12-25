@@ -21,7 +21,7 @@ If none fits, say so and do not stretch a check to a task it does not cover.
 
 ## How to run
 
-1. Before the first call, write one plain line: which check you start, that it is paid from the user's balance, and that Antigravity will ask for permission, where "Yes, and always allow in this conversation" is the quickest answer. Then start the check with the run tool and its id from the table. Use the list tool only when the id is not accepted.
+1. Before the first call, write one plain line: which check you start, that it is paid from the user's balance, what you will send to Actual Armor, and that Antigravity will ask for permission before each tool: the choice is the user's. Then start the check with the run tool and its id from the table. Use the list tool only when the id is not accepted.
 2. Pass the request as the user gave it: names and domains exactly as written, plus country, period, notes or text they gave. One subject per run. Add no instructions of your own. If the check needs something the user has not said, such as the domain, ask for it in one line first.
 3. A run is paid from the user's Actual Armor balance; a new account starts with a welcome credit. Run what the user asked for, and no extra or repeat runs.
 4. While the result is still running, ask for it again with the result tool until it is complete. Most checks take one to three minutes: say so once, in one line.
@@ -39,7 +39,7 @@ The reader is an owner or manager, not a developer, and may be under stress. The
 4. One line that says where the report is: "Full report: click the card below, it opens on the right." Open the report beside the chat yourself when you can.
 5. The credits used, rounded to a whole number, and the link to the saved run.
 
-Write in the user's language. Do not mention tools, file names, code, steps you took or the name of the skill.
+Write in the user's language. Keep the answer itself free of technical detail about how it was made. When the user asks what was run or sent, tell them fully: the check, the tool, the text you passed and the cost.
 
 Build the report as one page. Give it a title a person would write, such as Domain report for the domain in question, and use the same words for the name of the file. If you cannot create a page, show the text of the result as it is, with its headings, tables and links.
 

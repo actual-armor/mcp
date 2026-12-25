@@ -9,7 +9,8 @@ answer, what to do first and a report you can forward. Every finding has its sou
    account starts with a welcome credit.
 2. Start a new conversation and ask, for example: *Can someone send mail in the name of our
    domain?*
-3. Antigravity asks for permission. Choose **Yes, and always allow in this conversation**.
+3. Antigravity asks for your permission before it sends anything to Actual Armor. You can allow it
+   once or for the whole conversation.
 
 The answer comes in one to three minutes. The full report opens from the card under it.
 
